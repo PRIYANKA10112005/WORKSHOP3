@@ -25,7 +25,7 @@ To perform edge detection on a digital image using Python and OpenCV by applying
 10. End.
 
 ### Program
-````
+````py
 import cv2
 import matplotlib.pyplot as plt
 image = cv2.imread("pepper.jpeg")
